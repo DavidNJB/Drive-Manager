@@ -6,4 +6,4 @@ venv/
 *.log
 credentials.json
 token.json
-client_secret*.json
+client_secret*.jsondrive_health.db
